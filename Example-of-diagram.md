@@ -10,7 +10,7 @@
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
-![Wireframe for mobile app conversion](https://github.com/RequirementsEngineeringTemplate/System-Analysis-Project/blob/main/diagrams/wireframe_example.jpg)
+![CamScanner 08-30-2023 15 16_1](https://github.com/CamLee27/System_Analysis_Project/assets/143143185/50c7f3d1-ecde-47e2-b74b-18f07390cd3d)
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
