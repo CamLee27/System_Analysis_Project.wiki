@@ -36,10 +36,10 @@ In the wireframe, you can see that we converted the buttons to the top left side
 Here we list any items removed due to space restrictions and why they were ("not an essential function")
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 3 of the 5 "apply now" buttons
-    * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. the other thing
-    * a reason here
+1. 4 of the 5 "apply now" buttons
+    * Due to the small screen size we only kept the essentials so it doesn't seem like we're just shouting at people
+2. The "request info" button  
+    * Removed because this could easily be added to the "Admission" dropdown menu
 
 No other items were removed from the initial mockup.
 
