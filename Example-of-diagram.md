@@ -49,3 +49,8 @@ No other items were removed from the initial mockup.
 
 # Class Diagram
 
+![Class_Diagram](https://github.com/CamLee27/System_Analysis_Project/assets/143143185/540e0967-131c-4d5a-90e0-b763fdc65d8d)
+
+1. Provide reasoning behind the Classes and Functions you decided on - 3pts
+    * Graded on: Logical reasoning, connection to model, and grammar/spelling
+2. Answer (3-4 sentences): "How does this part of OODA, breaking down a project into needed objects and functions, help with planning? When might it not be the planning method & why?" - 2pts
