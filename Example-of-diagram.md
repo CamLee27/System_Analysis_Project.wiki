@@ -49,8 +49,10 @@ No other items were removed from the initial mockup.
 
 # Class Diagram
 
-![Class_Diagram](https://github.com/CamLee27/System_Analysis_Project/assets/143143185/540e0967-131c-4d5a-90e0-b763fdc65d8d)
+![Class_Diagram](https://github.com/CamLee27/System_Analysis_Project/assets/143143185/da965496-1ffc-4444-a076-66e719c00baf)
 
+## Diagram Reasoning
 The classes that were chosen are department, course, and address. The connection between the people and address is because everyone at Millikin will need an address. The people class is connected to the student and faculty because the faculty will have different positions and students will have different advisors and courses. Students have their own courses and departments while the faculty depends on the position which is why it is not connected to a department or course. Each department has courses which is why the department is also connected to the course class.
 
-The way that this part of OODA helps with planning is because it gives you an organized idea of what will be used. It lays out what you plan to be working on so you are able to see what classes are connected to each other and allows you to determine what is will likely be needed and what is not. The way that this might not be a good planning method is when there needs to be maintenance. There can be changes to how things are run and other classes that might need to be added later on. 
+## Diagram Advantages & Disadvantages
+The way that this part of OODA helps with planning is because it gives you an organized idea of what will be used. It lays out what you plan to be working on so you are able to see what classes are connected to each other and allows you to determine what will likely be needed and what is not. The way that this might not be a good planning method is when there needs to be maintenance. There can be changes to how things are run and other classes that might need to be added later on.
