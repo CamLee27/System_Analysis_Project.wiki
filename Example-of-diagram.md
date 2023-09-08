@@ -14,10 +14,10 @@
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Home (The "Home" button to redirect the user back to the homepage easily)
-2. Search ("Search" button for the user to easily search for functions they are looking for)
-3. Contact Us ("Contact Us" button to direct the user to contact Millikin)
-4. Apply ("Apply" button for the user to be directed to instructions for applying at Millikin)
+1. Home - The "Home" button to redirect the user back to the homepage easily
+2. Search - "Search" button for the user to easily search for functions they are looking for
+3. Contact Us - "Contact Us" button to direct the user to contact Millikin
+4. Apply - "Apply" button for the user to be directed to instructions for applying at Millikin
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
