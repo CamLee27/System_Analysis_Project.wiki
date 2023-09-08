@@ -32,16 +32,15 @@ In the wireframe, you can see that we converted the buttons to the top so it is 
 Here we list any items removed due to space restrictions and why they were ("not an essential function")
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 3 of the 5 "apply now" buttons on the homepage
-    * Due to the small screen size we only kept the essentials so it doesn't seem like we're just shouting at people
-2. The "request info" button on the homepage 
-    * Removed because this could easily be added to the "Admission" dropdown menu
-3. The large images
+1. Some of the "Apply" buttons on the homepage (Card #1)
+    * Due to the small screen size we only kept two of the "Apply" buttons for better space and not too much repetition with "Apply" buttons
+2. The "request info" button on the homepage (Card #1)
+    * Removed because this could easily be added to the "Admission" dropdown menu or somewhere else
+3. The horizontal letters for majors on the "Academics" page (Card #2)
+    * On a phone this would be hard to see all the letters without scrolling horizontally and/or would be too small for users to see and click their preferred letter for the major. Instead, there are 7 buttons with for a range of letters to choose from. 
+4. The large images
     * Since the screen size is a lot smaller large images were removed from the pages and will be replaced with smaller ones to fit the screen
-4. The horizontal alphabet on the "Academics" page
-    * On a phone this would be hard to see because of the screen size so 
-3. The large images
-    * Since the 
+
 
 ***
 
