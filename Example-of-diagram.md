@@ -21,9 +21,6 @@ A review of the existing website with feedback from the student body, provided t
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-Add a (quick, few sentences) paragraph explaining the problems converting some parts of the page to a mobile app. This is an important section for your resume because its showing you can both identify and solve an problems.
-
-If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
 
 One big problem with Millikin's homepage from the website being on mobile is that the mobile version can't have the same resolution as the website version. Because of this, we will have to make the buttons on the website fit on a phone by removing some buttons while keeping the most important functions on the homepage. Keeping all of the buttons will make it too hard for the user to navigate through them all without getting confused/frustrated while attempting to find the specific button they're looking for. The size of the images will also have to be reduced to fit the phone's resolution. 
 
