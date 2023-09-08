@@ -14,29 +14,34 @@
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Home
-2. About
-3. Contact Us
-4. Apply
+1. Home (The "Home" button to redirect the user back to the homepage easily)
+2. Search ("Search" button for the user to easily search for functions they are looking for)
+3. Contact Us ("Contact Us" button to direct the user to contact Millikin)
+4. Apply ("Apply" button for the user to be directed to instructions for applying at Millikin)
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
 
 One big problem with Millikin's homepage from the website being on mobile is that the mobile version can't have the same resolution as the website version. Because of this, we will have to make the buttons on the website fit on a phone by removing some buttons while keeping the most important functions on the homepage. Keeping all of the buttons will make it too hard for the user to navigate through them all without getting confused/frustrated while attempting to find the specific button they're looking for. The size of the images will also have to be reduced to fit the phone's resolution. 
 
-In the wireframe, you can see that we converted the buttons to the top left side so it is easier for the user to find the most important functions of the website. The search bar is at the top so the user can easily make a search for other functions. The Contact Us button is at the bottom of the page because most websites place their contact information at the bottom of the website. 
+In the wireframe, you can see that we converted the buttons to the top so it is easier for the user to find the most important functions of the website. The search bar is at the top so the user can easily make a search for other functions. The Contact Us button is at the bottom of the page because most websites place their contact information at the bottom of the website. 
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
-## Items removed from the homepage
+## Pages with items added or removed
 Here we list any items removed due to space restrictions and why they were ("not an essential function")
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 4 of the 5 "apply now" buttons
+1. 3 of the 5 "apply now" buttons on the homepage
     * Due to the small screen size we only kept the essentials so it doesn't seem like we're just shouting at people
-2. The "request info" button  
+2. The "request info" button on the homepage 
     * Removed because this could easily be added to the "Admission" dropdown menu
-
+3. The large images
+    * Since the screen size is a lot smaller large images were removed from the pages and will be replaced with smaller ones to fit the screen
+4. The horizontal alphabet on the "Academics" page
+    * On a phone this would be hard to see because of the screen size so 
+3. The large images
+    * Since the 
 
 ***
 
