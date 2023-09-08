@@ -1,7 +1,4 @@
-<!-- this is a comment: anything between a "not arrow" and "end arrow" don't show up but exist" -->
-<!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
-# This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts.
 
 ***
 
@@ -10,6 +7,7 @@
 # Initial Wireframe sketch
 
 ![CamScanner 08-30-2023 15 16_1](https://github.com/CamLee27/System_Analysis_Project/assets/143143185/50c7f3d1-ecde-47e2-b74b-18f07390cd3d)
+
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
