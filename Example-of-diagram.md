@@ -65,28 +65,16 @@ The way that this part of OODA helps with planning is because it gives you an or
 
 ## List of essential functions
 
-1. Store - The "Store" button to take the user to the screen with products where they can purchase items
-2. About Us - The "About Us" button for the user to easily find and view the mission of KevCam
-3. Contact Us - The "Contact Us" button is to direct the user to enter their details to contact KevCam
-4. Sign In/Up- The "Sign In/Up" button for the user to be directed to a screen where they can sign up for or sign into an account
+1. Sign In/Up - The "Sign In/Up" button for the user to be directed to a screen where they can sign up for or sign into an account
+2. Store - The "Store" button to take the user to the screen with products where they can purchase items
+3. About Us - The "About Us" button for the user to easily find and view the mission of KevCam
+4. Contact Us - The "Contact Us" button is to direct the user to enter their details to contact KevCam 
 
 
-## Changes made to convert functions
+## Reasoning for these functions
 
-One big problem with Millikin's homepage from the website being on mobile is that the mobile version can't have the same resolution as the website version. Because of this, we will have to make the buttons on the website fit on a phone by removing some buttons while keeping the most important functions on the homepage. Keeping all of the buttons will make it too hard for the user to navigate through them all without getting confused/frustrated while attempting to find the specific button they're looking for. The size of the images will also have to be reduced to fit the phone's resolution. 
-
-In the wireframe, you can see that we converted the buttons to the top so it is easier for the user to find the most important functions of the website. The search bar is at the top so the user can easily make a search for other functions. The Contact Us button is at the bottom of the page because most websites place their contact information at the bottom of the website. 
-
-
-## Pages with items added or removed
-Here we list any items removed due to space restrictions and why they were ("not an essential function")
-
-
-1. Some of the "Apply" buttons on the homepage (Card #1)
-    * Due to the small screen size we only kept two of the "Apply" buttons for better space and not too much repetition with "Apply" buttons
-2. The "request info" button on the homepage (Card #1)
-    * Removed because this could easily be added to the "Admission" dropdown menu or somewhere else
-3. The horizontal letters for majors on the "Academics" page (Card #2)
-    * On a phone this would be hard to see all the letters without scrolling horizontally and/or would be too small for users to see and click their preferred letter for the major. Instead, there are 7 buttons with for a range of letters to choose from. 
-4. The large images
-    * Since the screen size is a lot smaller large images were removed from the pages and will be replaced with smaller ones to fit the screen
+1. The "Sign In/Up Page" will take the user to the sign-in page where they will create their account. They will need to create an account to make purchases on the website. 
+2. The "Store" button will lead to the store where the customers are able to see products and their prices. They are able to filter/sort those items by using the filter and sort buttons which will help them lower the range of products to help find what they are looking for.  
+3. The "About Us" button will take the user to the About Us page where they will see our mission and any other facts or important details about KevCam.
+4. The "Contact Us" button will redirect the user to the page where they are able to enter their name, email, phone number, and their feedback. We need feedback to help fix the things that the users have problems with and know what the users already like. 
+ 
