@@ -58,7 +58,7 @@ The way that this part of OODA helps with planning is because it gives you an or
 
 
 
-## Wireframe Storyboard
+# Wireframe Storyboard
 
 ![Project_Wireframe](https://github.com/CamLee27/System_Analysis_Project/assets/143143185/6c5240df-4549-41a9-af3b-37fa5e2c5760)
 
