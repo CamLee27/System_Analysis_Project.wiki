@@ -62,10 +62,10 @@ The way that this part of OODA helps with planning is because it gives you an or
 
 ## List of essential functions
 
-1. Store- The "Store" button to take the user to the screen with products
-2. Search - The "Search" button for the user to easily search for functions they are looking for
+1. Store - The "Store" button to take the user to the screen with products
+2. About Us - The "About Us" button for the user to easily view the mission of KevCam
 3. Contact Us - The "Contact Us" button to direct the user to contact KevCam
-4. Sign In/Up- The "Sign In/Up" button for the user to be directed to a screen where they can sign up or sign in. 
+4. Sign In/Up- The "Sign In/Up" button for the user to be directed to a screen where they can sign up or sign in
 
 
 ## Changes made to convert functions
