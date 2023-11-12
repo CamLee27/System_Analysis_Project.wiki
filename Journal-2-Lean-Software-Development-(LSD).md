@@ -10,4 +10,4 @@ A disadvantage of using Lean Software Development is how much it depends on accu
 
 # Use on project
 
-Our team decided that we would like to use it in ___ for our project
+Our team decided that we would like to use parts of Lean Software Development for our project. The reason for this is that we believe in a trucking company it is very important to keep our operations efficient if we want to be successful and keep customers satisfied. 
