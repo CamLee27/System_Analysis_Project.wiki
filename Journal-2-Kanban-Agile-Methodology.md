@@ -1,10 +1,10 @@
 # Why it was chosen
-Kanban Agile Methodology was selected because
+Kanban Agile Methodology was selected because ____
 
 # Advantages & Disadvantages
 
-An advantage of using Kanban Agile Methodology is
-A disadvantage of using Kanban Agile Methodology is
+An advantage of using Kanban Agile Methodology is ____
+A disadvantage of using Kanban Agile Methodology is _____
 
 # Use on project
 
