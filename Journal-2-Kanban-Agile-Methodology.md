@@ -1,5 +1,5 @@
 # Why it was chosen
-Kanban Agile Methodology was selected because ____
+Kanban Agile Methodology was selected because 
 
 # Advantages & Disadvantages
 
